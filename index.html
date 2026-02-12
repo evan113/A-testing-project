@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dr. Evan Valdes | Academic Profile</title>
+    <meta
+      name="description"
+      content="Professional academic website for Dr. Evan Valdes featuring biography, research interests, CV, and contact information."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero" id="top">
+      <nav class="site-nav">
+        <a href="#top" class="brand">Dr. Evan Valdes</a>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#research">Research</a>
+          <a href="#position">Position</a>
+          <a href="#cv">CV</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      <div class="hero-content">
+        <div class="profile-card" aria-live="polite">
+          <img
+            id="profilePreview"
+            class="profile-image"
+            src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=80"
+            alt="Portrait preview"
+          />
+          <label class="upload-label" for="profileUpload">Upload profile photo</label>
+          <input
+            id="profileUpload"
+            class="upload-input"
+            type="file"
+            accept="image/png, image/jpeg, image/webp"
+          />
+          <p class="upload-note">Tip: upload your provided headshot after deployment if you'd like to replace the default image.</p>
+        </div>
+
+        <div class="hero-text">
+          <p class="eyebrow">Academic Profile</p>
+          <h1>Dr. Evan Valdes, Ph.D.</h1>
+          <p>
+            Clinical and research professional with a focus on psychological science,
+            evidence-based practice, and high-impact scholarly dissemination.
+          </p>
+          <a class="button" href="#contact">Get in touch</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="about" class="section">
+        <h2>Detailed Summary</h2>
+        <p>
+          I am a researcher and academic professional with expertise in psychology,
+          mental health, and translational science. My work bridges rigorous empirical
+          research with practical application, with a commitment to improving outcomes
+          for individuals and communities through evidence-informed approaches.
+        </p>
+        <p>
+          Across teaching, research, and scholarly collaboration, I prioritize
+          methodological rigor, open science principles, and mentorship. I actively
+          contribute to interdisciplinary work and engage with international research
+          networks to advance knowledge in clinical and behavioral domains.
+        </p>
+      </section>
+
+      <section id="research" class="section muted">
+        <h2>Research Interests</h2>
+        <ul class="grid-list">
+          <li>Clinical psychology and mental health outcomes</li>
+          <li>Evidence-based intervention design and evaluation</li>
+          <li>Behavioral science and psychological assessment</li>
+          <li>Open science, reproducibility, and research transparency</li>
+          <li>Interdisciplinary collaboration in health research</li>
+        </ul>
+      </section>
+
+      <section id="position" class="section">
+        <h2>Current Position</h2>
+        <p>
+          Currently active in academic and research-facing roles, with ongoing
+          contributions to scholarship, supervision, and professional service.
+          For the most current appointment details, view the official profile link below.
+        </p>
+        <p>
+          <a class="inline-link" href="https://www.massey.ac.nz/massey/expertise/profile.cfm?stref=140822" target="_blank" rel="noopener noreferrer">
+            View Massey University profile
+          </a>
+        </p>
+      </section>
+
+      <section id="cv" class="section muted">
+        <h2>Curriculum Vitae</h2>
+        <p>
+          A hosted CV is available below. You can replace this page with your full CV PDF
+          at any time by uploading a file named <code>cv.pdf</code> to this repository root.
+        </p>
+        <div class="cv-actions">
+          <a class="button secondary" href="cv.html">View hosted CV page</a>
+          <a class="button secondary" href="cv-template.md">Download CV template</a>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <h2>Contact & Profiles</h2>
+        <p>You can connect via the following professional and academic profiles:</p>
+        <ul class="links-list">
+          <li><a href="https://www.linkedin.com/in/evan-valdes-ph-d-86920623/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://www.researchgate.net/profile/Evan-Valdes?ev=hdr_xprf" target="_blank" rel="noopener noreferrer">ResearchGate</a></li>
+          <li><a href="https://scholar.google.com/citations?user=HV-J3TcAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a></li>
+          <li><a href="https://www.massey.ac.nz/massey/expertise/profile.cfm?stref=140822" target="_blank" rel="noopener noreferrer">Massey University Profile</a></li>
+          <li><a href="https://osf.io/profile" target="_blank" rel="noopener noreferrer">Open Science Framework</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Dr. Evan Valdes. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
